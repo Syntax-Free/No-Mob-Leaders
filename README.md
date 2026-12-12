@@ -53,7 +53,7 @@ Do **NOT** open an issue asking for a 1.20.1 backport. If you are still running 
 ## Installation
 
 ### The "I Value My Time" Method *(Recommended)*
-1. Download the `.jar` matching your version from **[Modrinth](https://modrinth.com/mod/nomobleaders)** or **[Releases](../../releases)**.
+1. Download the `.jar` matching your version from **[Modrinth](https://modrinth.com/mod/nomobleaders)**.
 2. Drop it into your `mods/` folder.
 3. Enjoy a functional gold farm.
 
