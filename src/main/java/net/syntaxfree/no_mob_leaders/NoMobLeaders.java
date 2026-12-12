@@ -7,6 +7,8 @@ import net.minecraft.ChatFormatting;
 import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
+import net.minecraft.server.permissions.PermissionCheck;
+import net.minecraft.server.permissions.Permissions;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
@@ -21,6 +23,9 @@ public class NoMobLeaders implements ModInitializer {
     @SuppressWarnings("unused")
     public static final String MOD_ID = "no_mob_leaders";
 
+    private static final PermissionCheck GAMEMASTER_PERMISSION =
+            new PermissionCheck.Require(Permissions.COMMANDS_GAMEMASTER);
+
     private static final Identifier VANILLA_LEADER_BONUS = Identifier.tryParse("minecraft:leader_zombie_bonus");
     private static final Identifier VANILLA_REINFORCEMENT_CALLER = Identifier.tryParse("minecraft:reinforcement_caller_charge");
     private static final Identifier VANILLA_REINFORCEMENT_CALLEE = Identifier.tryParse("minecraft:reinforcement_callee_charge");
@@ -34,7 +39,7 @@ public class NoMobLeaders implements ModInitializer {
 
         CommandRegistrationCallback.EVENT.register((dispatcher, _, _) -> dispatcher.register(
                 Commands.literal("nomobleaders")
-                        .requires(Commands.hasPermission(Commands.LEVEL_GAMEMASTERS))
+                        .requires(Commands.hasPermission(GAMEMASTER_PERMISSION))
                         .then(Commands.literal("reload")
                                 .executes(context -> {
                                     ModConfig.load();

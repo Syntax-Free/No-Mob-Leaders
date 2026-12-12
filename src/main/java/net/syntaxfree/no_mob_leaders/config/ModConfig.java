@@ -35,7 +35,8 @@ public class ModConfig {
             "minecraft:zombified_piglin",
             "minecraft:husk",
             "minecraft:drowned",
-            "minecraft:zombie_villager"
+            "minecraft:zombie_villager",
+            "minecraft:frostbite"
     );
 
     private static final Gson GSON = new GsonBuilder()
