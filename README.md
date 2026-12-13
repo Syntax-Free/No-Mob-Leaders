@@ -36,11 +36,11 @@ I don't negotiate with hostile mobs, and I certainly don't tolerate unoptimized 
 
 ## Supported Versions
 
-Compiled across **4 distinct codebases** to support everything from **1.21 up to 26.2**.
+Compiled across **4 distinct codebases** to support everything from **1.21 up to 26.4** (or whatever the latest version is currently supported in Modrinth I'm too lazy to regularly update this README).
 
-| Version Range | Status |
-|:---|:---|
-| **Minecraft 1.21 – 26.2** | 🟢 **Fully Supported** |
+| Version Range                | Status |
+|:-----------------------------|:---|
+| **Minecraft 1.21 – 26.4**    | 🟢 **Fully Supported** |
 | **Minecraft 1.20 and below** | 🔴 **ABSOLUTELY NOT** |
 
 ### ⚠️ A Note on Legacy Versions (1.20.x & Below)
