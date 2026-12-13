@@ -2,7 +2,7 @@
 
 > *"Equal rights for hostile mobs. By which I mean: you all die in one fall."*
 
-[![Minecraft](https://img.shields.io/badge/Minecraft-1.21%20--%2026.2-blueviolet?style=flat-square&logo=minecraft&logoColor=white)](https://modrinth.com/mod/nomobleaders)
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.21%20--%2026.4-blueviolet?style=flat-square&logo=minecraft&logoColor=white)](https://modrinth.com/mod/nomobleaders)
 [![Fabric](https://img.shields.io/badge/Loader-Fabric-lightgrey?style=flat-square&logo=fabric&logoColor=black)](https://fabricmc.net/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
